@@ -1,0 +1,190 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Montserrat',sans-serif;
+}
+
+body{
+    background:#f2ece5;
+}
+
+.container{
+    min-height:100vh;
+    display:grid;
+    grid-template-rows:110px 1fr auto;
+}
+
+
+
+.header{
+    background:#250733;
+    display:grid;
+    grid-template-columns:170px 60px 340px 1fr 240px;
+    align-items:center;
+    gap:20px;
+    padding:15px 35px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.logo img{
+    width:150px;
+}
+
+.cart img{
+    width:34px;
+    cursor:pointer;
+}
+
+.search{
+    background:#fff;
+    border-radius:40px;
+    display:flex;
+    align-items:center;
+    padding:10px 18px;
+}
+
+.search img{
+    width:18px;
+    margin-right:10px;
+}
+
+.search input{
+    border:none;
+    outline:none;
+    width:100%;
+    font-size:14px;
+}
+
+.menu{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+}
+
+.menu a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+.menu a:hover,
+.menu .ativo{
+    color:#d8b4ff;
+}
+
+.login{
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    gap:15px;
+}
+
+.login button{
+    border:none;
+    padding:12px 24px;
+    border-radius:30px;
+    background:#fff;
+    color:#250733;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.login span{
+    color:#fff;
+    font-size:14px;
+}
+
+.contato-page {
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+}
+
+
+.contato-box {
+    background: white;
+    width: 700px;
+    border-radius: 15px;
+    border: 2px solid #1e90ff;
+    padding: 40px;
+    text-align: center;
+}
+
+
+.contato-box h1 {
+    font-size: 18px;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+
+.contato-box textarea {
+    width: 90%;
+    border: none;
+    background: #d9d9d9;
+    padding: 15px;
+    resize: none;
+    border-radius: 3px;
+    font-size: 14px;
+    outline: none;
+}
+
+
+.btn-enviar {
+    margin-top: 20px;
+    background: #d9d9d9;
+    border: none;
+    padding: 10px 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.mensagem {
+    margin-top: 30px;
+    text-align: left;
+}
+
+.mensagem h2 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.mensagem p {
+    font-size: 12px;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+
+.footer {
+    background: #2b0a3d;
+    color: white;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 60px;
+}
+
+.footer-logo img {
+    width: 80px;
+}
+
+.footer-menu {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+}
+
+.footer-info {
+    font-size: 11px;
+    text-align: right;
+}
